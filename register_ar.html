@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>نموذج التسجيل الشامل للطلاب</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: #09010a;">
+    
+    <div class="main-container">
+        <div class="column">
+            <h2 style="color: #e32121; border-bottom: 2px solid #e32121; padding-bottom: 10px; margin-bottom: 20px;">نموذج التسجيل الشامل للطلاب</h2>
+            
+            <nav style="background-color: #f11d11; padding: 10px; text-align: center; margin-bottom: 20px;">
+                <a href="./index.html" style="color:white; margin: 0 10px;">الرئيسية</a>
+                <a href="./media.html" style="color:white; margin: 0 10px;">الوسائط</a>
+                <a href="./about.html" style="color:white; margin: 0 10px;">اللائحة</a>
+                <a href="./register_ar.html" class="active" style="color:white; margin: 0 10px; font-weight: bold;">تسجيل</a>
+            </nav>
+            
+            <div class="content-box">
+                
+                <div class="lang-switcher" style="text-align: left; margin-bottom: 25px; padding: 5px 0;">
+                    <a href="register.html" style="color: white; background-color: #e32121; padding: 8px 15px; border-radius: 5px; text-decoration: none; font-weight: bold; border: 2px solid #FFD700;">Switch to English</a>
+                </div>
+
+                <div class="main-container" style="max-width: 95%; padding: 30px; direction: rtl;"> 
+                    
+                    <h1 style="color: #e32121; text-align: center; margin-bottom: 20px;">✍ نموذج التسجيل الشامل</h1>
+                    <p style="color: #ccc; text-align: center; margin-bottom: 30px;">يوضح استخدام وسوم النماذج والتحقق المنظم من صحة البيانات.</p>
+                    
+                    <form action="/submit_full_registration" method="post" style="padding: 20px;">
+                        
+                        <section class="form-section" style="background-color: #4a1a1a; padding: 15px; border-radius: 5px; margin-bottom: 20px;">
+                            <h2 style="color: #f0f5fa; border-bottom: 2px solid #e32121; padding-bottom: 10px; margin-bottom: 20px;">1. بيانات التعريف الشخصية</h2>
+                            
+                            <div class="form-group"><label for="full_name" style="color:#f0f5fa; display: block; margin-bottom: 5px;">الاسم الكامل (كما في البطاقة):</label>
+                                <input type="text" id="full_name" name="name" required placeholder="ادخل اسمك الرباعي" style="background-color: #360a0a; color: #f0f5fa; border: 1px solid #7a3a3a; width: 100%; text-align: right;"></div>
+                            
+                            <div class="form-group"><label for="national_id" style="color:#f0f5fa; display: block; margin-bottom: 5px;">الرقم القومي (14 رقم):</label>
+                                <input type="text" id="national_id" name="national_id" required pattern="[0-9]{14}" maxlength="14" minlength="14" placeholder="ادخل 14 رقمًا بدون مسافات" style="background-color: #360a0a; color: #f0f5fa; border: 1px solid #7a3a3a; width: 100%; text-align: right;"></div>
+                            
+                            <div class="form-group">
+                                <label style="color:#f0f5fa; display: block; margin-bottom: 5px;">النوع:</label>
+                                <div style="display: flex; gap: 30px; color: #f0f5fa; justify-content: flex-end;">
+                                    <label for="gender_female">
+                                        أنثى <input type="radio" id="gender_female" name="gender" value="female" required> 
+                                    </label>
+                                    <label for="gender_male">
+                                        ذكر <input type="radio" id="gender_male" name="gender" value="male" required>
+                                    </label>
+                                </div>
+                            </div>
+                        </section>
+                        
+                        <section class="form-section" style="background-color: #4a1a1a; padding: 15px; border-radius: 5px; margin-bottom: 20px;">
+                            <h2 style="color: #f0f5fa; border-bottom: 2px solid #e32121; padding-bottom: 10px; margin-bottom: 20px;">2. تفاصيل الاتصال والعنوان</h2>
+                            
+                            <div class="form-group"><label for="student_email" style="color:#f0f5fa; display: block; margin-bottom: 5px;">البريد الإلكتروني:</label>
+                                <input type="email" id="student_email" name="email" required placeholder="example@domain.com" style="background-color: #360a0a; color: #f0f5fa; border: 1px solid #7a3a3a; width: 100%; text-align: right;"></div>
+                                
+                            <div class="form-group"><label for="phone_number" style="color:#f0f5fa; display: block; margin-bottom: 5px;">رقم الهاتف الجوال:</label>
+                                <input type="tel" id="phone_number" name="phone" required placeholder="مثال: 01xxxxxxxxx" style="background-color: #360a0a; color: #f0f5fa; border: 1px solid #7a3a3a; width: 100%; text-align: right;"></div>
+
+                            <div class="form-group"><label for="governorate_select" style="color:#f0f5fa; display: block; margin-bottom: 5px;">المحافظة:</label>
+                                <select id="governorate_select" name="governorate" required style="background-color: #360a0a; color: #f0f5fa; border: 1px solid #7a3a3a; width: 100%; direction: rtl;">
+                                    <option value="">-- اختر محافظتك --</option>
+                                    <option value="cairo">القاهرة</option>
+                                    <option value="giza">الجيزة</option>
+                                    <option value="alexandria">الإسكندرية</option>
+                                    <option value="qalyubia">القليوبية</option>
+                                    <option value="sharqia">الشرقية</option>
+                                    <option value="monufia">المنوفية</option>
+                                    <option value="beheira">البحيرة</option>
+                                    <option value="gharbia">الغربية</option>
+                                    <option value="kafr_elsheikh">كفر الشيخ</option>
+                                    <option value="damietta">دمياط</option>
+                                    <option value="dakahlia">الدقهلية</option>
+                                    <option value="ismailia">الإسماعيلية</option>
+                                    <option value="suez">السويس</option>
+                                    <option value="port_said">بورسعيد</option>
+                                    <option value="luxor">الأقصر</option>
+                                    <option value="aswan">أسوان</option>
+                                    <option value="qena">قنا</option>
+                                    <option value="sohag">سوهاج</option>
+                                    <option value="assiut">أسيوط</option>
+                                    <option value="minya">المنيا</option>
+                                    <option value="fayoum">الفيوم</option>
+                                    <option value="beni_suef">بني سويف</option>
+                                    <option value="red_sea">البحر الأحمر</option>
+                                    <option value="matrouh">مطروح</option>
+                                    <option value="new_valley">الوادي الجديد</option>ِ
+                                    <option value="north_sinai">شمال سيناء</option>
+                                    <option value="south_sinai">جنوب سيناء</option>
+                                </select></div>
+                            
+                            <div class="form-group"><label for="full_address" style="color:#f0f5fa; display: block; margin-bottom: 5px;">العنوان السكني التفصيلي:</label>
+                                <textarea id="full_address" name="address" rows="4" required placeholder="ادخل العنوان بالكامل" style="background-color: #360a0a; color: #f0f5fa; border: 1px solid #7a3a3a; width: 100%; text-align: right;"></textarea></div>
+                        </section>
+                        
+                        <div style="text-align: center; margin-top: 30px;">
+                            <input type="submit" value="إرسال طلب التسجيل" style="padding: 12px 25px; background-color: #e32121; color: white; border: none; cursor: pointer; border-radius: 5px; font-size: 16px;">
+                        </div>
+                        
+                    </form>
+                </div>
+                
+            </div> </div> </div> <footer class="main-footer" style="background-color: #333; color: white; text-align: center; padding: 15px 0;">
+        <p>&copy; 2025 College Project. All rights reserved.</p>
+    </footer>
+</body>
+</html>

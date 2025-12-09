@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Comprehensive Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: #09010a;">
+  <div class="main-container">
+    <div class="column">
+      <h2 style="color: #e32121; border-bottom: 2px solid #e32121; padding-bottom: 10px; margin-bottom: 20px;">
+        Comprehensive Student Registration Form
+      </h2>
+
+      <nav style="background-color: #f11d11; padding: 10px; text-align: center; margin-bottom: 20px;">
+        <a href="./index.html" style="color:white; margin: 0 10px;">Home</a>
+        <a href="./media.html" style="color:white; margin: 0 10px;">Media</a>
+        <a href="./about.html" style="color:white; margin: 0 10px;">About</a>
+        <a href="./register.html" class="active" style="color:white; margin: 0 10px; font-weight: bold;">Register</a>
+      </nav>
+
+      <div class="content-box">
+        <div class="lang-switcher" style="text-align: left; margin-bottom: 25px; padding: 5px 0;">
+          <a href="register_ar.html" style="color: white; background-color: #e32121; padding: 8px 15px; border-radius: 5px; text-decoration: none; font-weight: bold; border: 2px solid #FFD700;">
+            Switch to Arabic
+          </a>
+        </div>
+
+        <div class="main-container" style="max-width: 95%; padding: 30px;">
+          <h1 style="color: #e32121; text-align: center; margin-bottom: 20px;">✍ Comprehensive Registration Form</h1>
+          <p style="color: #ccc; text-align: center; margin-bottom: 30px;">
+            Demonstrates the use of form tags and structured data validation.
+          </p>
+
+          <form action="/submit_full_registration" method="post" style="padding: 20px;">
+            <!-- Section 1: Personal Identification -->
+            <section class="form-section" style="background-color: #4a1a1a; padding: 15px; border-radius: 5px; margin-bottom: 20px;">
+              <h2 style="color: #f0f5fa; border-bottom: 2px solid #e32121; padding-bottom: 10px; margin-bottom: 20px;">
+                1. Personal Identification
+              </h2>
+
+              <div class="form-group">
+                <label for="full_name" style="color:#f0f5fa; display: block; margin-bottom: 5px;">Full Name (as on ID):</label>
+                <input type="text" id="full_name" name="name" required placeholder="Enter your full name"
+                  style="background-color: #360a0a; color: #f0f5fa; border: 1px solid #7a3a3a; width: 100%; text-align: left;">
+              </div>
+
+              <div class="form-group">
+                <label for="national_id" style="color:#f0f5fa; display: block; margin-bottom: 5px;">National ID (14 digits):</label>
+                <input type="text" id="national_id" name="national_id" required pattern="[0-9]{14}" maxlength="14" minlength="14"
+                  placeholder="Enter 14 digits without spaces"
+                  style="background-color: #360a0a; color: #f0f5fa; border: 1px solid #7a3a3a; width: 100%; text-align: left;">
+              </div>
+
+              <div class="form-group">
+                <label style="color:#f0f5fa; display: block; margin-bottom: 5px;">Gender:</label>
+                <div style="display: flex; gap: 30px; color: #f0f5fa;">
+                  <label for="gender_female">Female
+                    <input type="radio" id="gender_female" name="gender" value="female" required>
+                  </label>
+                  <label for="gender_male">Male
+                    <input type="radio" id="gender_male" name="gender" value="male" required>
+                  </label>
+                </div>
+              </div>
+            </section>
+
+            <!-- Section 2: Contact & Address Details -->
+            <section class="form-section" style="background-color: #4a1a1a; padding: 15px; border-radius: 5px; margin-bottom: 20px;">
+              <h2 style="color: #f0f5fa; border-bottom: 2px solid #e32121; padding-bottom: 10px; margin-bottom: 20px;">
+                2. Contact & Address Details
+              </h2>
+
+              <div class="form-group">
+                <label for="student_email" style="color:#f0f5fa; display: block; margin-bottom: 5px;">Email Address:</label>
+                <input type="email" id="student_email" name="email" required placeholder="example@domain.com"
+                  style="background-color: #360a0a; color: #f0f5fa; border: 1px solid #7a3a3a; width: 100%; text-align: left;">
+              </div>
+
+              <div class="form-group">
+                <label for="phone_number" style="color:#f0f5fa; display: block; margin-bottom: 5px;">Mobile Number:</label>
+                <input type="tel" id="phone_number" name="phone" required placeholder="Example: 01xxxxxxxxx"
+                  style="background-color: #360a0a; color: #f0f5fa; border: 1px solid #7a3a3a; width: 100%; text-align: left;">
+              </div>
+
+              <div class="form-group">
+                <label for="governorate_select" style="color:#f0f5fa; display: block; margin-bottom: 5px;">Governorate:</label>
+                <select id="governorate_select" name="governorate" required
+                  style="background-color: #360a0a; color: #f0f5fa; border: 1px solid #7a3a3a; width: 100%;">
+                  <option value="">-- Select Your Governorate --</option>
+                  <option value="cairo">Cairo</option>
+                  <option value="giza">Giza</option>
+                  <option value="alexandria">Alexandria</option>
+                  <option value="qalyubia">Qalyubia</option>
+                  <option value="sharqia">Sharqia</option>
+                  <option value="monufia">Monufia</option>
+                  <option value="beheira">Beheira</option>
+                  <option value="gharbia">Gharbia</option>
+                  <option value="kafr_elsheikh">Kafr El-Sheikh</option>
+                  <option value="damietta">Damietta</option>
+                  <option value="dakahlia">Dakahlia</option>
+                  <option value="ismailia">Ismailia</option>
+                  <option value="suez">Suez</option>
+                  <option value="port_said">Port Said</option>
+                  <option value="luxor">Luxor</option>
+                  <option value="aswan">Aswan</option>
+                  <option value="qena">Qena</option>
+                  <option value="sohag">Sohag</option>
+                  <option value="assiut">Assiut</option>
+                  <option value="minya">Minya</option>
+                  <option value="fayoum">Fayoum</option>
+                  <option value="beni_suef">Beni Suef</option>
+                  <option value="red_sea">Red Sea</option>
+                  <option value="matrouh">Matrouh</option>
+                  <option value="new_valley">New Valley</option>
+                  <option value="north_sinai">North Sinai</option>
+                  <option value="south_sinai">South Sinai</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="full_address" style="color:#f0f5fa; display: block; margin-bottom: 5px;">Full Address:</label>
+                <textarea id="full_address" name="address" rows="4" required placeholder="Enter the full address"
+                  style="background-color: #360a0a; color: #f0f5fa; border: 1px solid #7a3a3a; width: 100%; text-align: left;"></textarea>
+              </div>
+            </section>
+
+            <div style="text-align: center; margin-top: 30px;">
+              <input type
